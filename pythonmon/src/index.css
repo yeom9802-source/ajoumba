@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-python-blue: #3776ab;
+  --color-python-yellow: #ffd343;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #f0fdf4; /* tailwind green-50 */
+  overflow-x: hidden;
+  user-select: none;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
